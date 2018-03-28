@@ -36,7 +36,7 @@ listTokens.ForEach(delegate(Token, t){
   Console.WriteLine(string.Format("{0}: {1}", t.Text, t.Type)); 
 });
 //It will display:
-//a: ID
-//+:SUM
-//b: ID
+// a: ID
+// +:SUM
+// b: ID
 ```
