@@ -40,3 +40,5 @@ listTokens.ForEach(delegate(Token, t){
 // +:SUM
 // b: ID
 ```
+_Possible issues using NextToken after use the method ListOfTokens. May be it will consume all the tokens and then NextToken will return EOL consecutive_
+***
